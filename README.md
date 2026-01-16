@@ -1,116 +1,112 @@
 # Intelligency360 - Cybersecurity Learning Platform
 
-This is a solution to the frontend developer assessment for CyberSpector. The project implements a Figma design with API integration, featuring a login system and dynamic course catalog.
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 
-## Table of contents
-
-- [Overview](#overview)
-  - [The challenge](#the-challenge)
-  - [Screenshot](#screenshot)
-  - [Links](#links)
-- [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
-  - [Useful resources](#useful-resources)
-- [Author](#author)
-
-## Overview
-
-### The challenge
-
-Users should be able to:
-
-- Log in to the application using email and password (frontend-only authentication)
-- View error messages when login credentials are invalid or empty
-- Access the dashboard after successful authentication
-- View a grid of cybersecurity course cards populated from an external API
-- See course information including module number, duration, title, description, and progress
-- View a visual progress bar showing completion percentage
-- See loading skeleton cards while data is being fetched
-- View error messages with retry functionality if API calls fail
-- Log out from the dashboard and return to the login page
-- Experience a fully responsive layout optimized for mobile, tablet, and desktop screens
-- See hover and focus states for all interactive elements
-
-### Screenshot
+A modern, responsive cybersecurity learning platform built as a frontend assessment for CyberSpector. Features a complete authentication system, dynamic course catalog with API integration, and pixel-perfect implementation of the provided Figma design.
 
 ![Screenshot](screenshot.jpg)
 
-**Login Page:**
+## 🔗 Links
 
-- Responsive login form with email and password inputs
-- Error state display for failed login attempts
+- **Live Demo:** [intelligency360.netlify.app](https://intelligency360.netlify.app/)
+- **Figma Design:** [View Original Design](https://www.figma.com/design/SMsiGM3lrImaQHDy9qJYxi/Intelligency360?node-id=41-62)
+- **Repository:** [github.com/hsu-sam/CyberSector](https://github.com/hsu-sam/CyberSector)
+
+## 📋 Table of Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [Installation](#installation)
+- [Built With](#built-with)
+- [Key Learnings](#key-learnings)
+- [Resources](#resources)
+- [Author](#author)
+
+## 🎯 Overview
+
+This project is a solution to the frontend developer assessment for CyberSpector, implementing a Figma design with full API integration. The application features a complete authentication flow and a dynamic course catalog system.
+
+### The Challenge
+
+Build a fully functional learning platform where users can:
+
+- Log in using email and password (frontend-only authentication)
+- View error messages for invalid or empty credentials
+- Access a dashboard after successful authentication
+- Browse cybersecurity courses from an external API
+- View course details including module number, duration, title, description, and progress
+- See visual progress bars showing completion percentage
+- Experience skeleton loading states during data fetch
+- Retry failed API calls with error messages
+- Log out and return to the login page
+- Enjoy a fully responsive layout across all devices
+- Interact with hover and focus states on all elements
+
+## ✨ Features
+
+### Login Page
+- Responsive form with email and password inputs
+- Real-time validation and error state display
 - Links to create account and company code login
 
-**Dashboard:**
+### Dashboard
+- Navigation bar with user email and logout functionality
+- Responsive grid layout (1-4 columns based on screen size)
+- Course cards displaying thumbnails, module info, titles, descriptions, and progress bars
+- Skeleton loading states for better UX
+- Error handling with retry functionality
 
-- Navigation bar with user email and logout button
-- Grid layout of course cards (1-4 columns based on screen size)
-- Each card displays: thumbnail image, module info, title, description, and progress bar
-
-### Links
-
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: (https://intelligency360.netlify.app/)
-- Figma Design: [View Design](https://www.figma.com/design/SMsiGM3lrImaQHDy9qJYxi/Intelligency360?node-id=41-62)
-
-## Installation
+## 🚀 Installation
 
 ### Prerequisites
 
-- Node.js 16+ and npm (or yarn)
+- Node.js 16 or higher
+- npm or yarn package manager
 
-### Steps
+### Setup Steps
 
 1. **Clone the repository**
-
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/hsu-sam/CyberSector.git
    cd intelligency360
    ```
 
 2. **Install dependencies**
-
    ```bash
    npm install
    ```
 
-3. **Run the development server**
-
+3. **Start development server**
    ```bash
    npm run dev
    ```
-
-   The app will be available at `http://localhost:5173` (Vite) or `http://localhost:3000` (CRA)
+   The app will be available at `http://localhost:5173`
 
 4. **Build for production**
    ```bash
    npm run build
-   npm run preview  # Preview production build
+   npm run preview  # Preview the production build
    ```
 
-## My process
+## 🛠️ Built With
 
-### Built with
-
+- **React** - JavaScript library for building user interfaces
+- **Tailwind CSS** - Utility-first CSS framework
+- **Vite** - Next-generation frontend build tool
+- **React Context API** - Global state management for authentication
+- **Fetch API** - HTTP client for API requests
+- **Picsum Photos** - Placeholder image service
 - Semantic HTML5 markup
-- CSS custom properties (Tailwind CSS)
-- Flexbox
-- CSS Grid
+- CSS Grid & Flexbox
 - Mobile-first workflow
-- React (https://reactjs.org/) - JS library
-- Tailwind CSS(https://tailwindcss.com/) - For styles
-- React Context API - For state management
-- Fetch API - For HTTP requests
-- Picsum Photos(https://picsum.photos/) - For placeholder images
 
-### What I learned
+## 💡 Key Learnings
 
-This project reinforced several key concepts and introduced me to new challenges:
+### 1. Frontend Authentication with Context API
 
-**1. Frontend-only Authentication with Context API**
-
-I learned how to implement a simple authentication system without a backend using React Context. This taught me the importance of state management for global app state:
+Implemented a simple yet effective authentication system using React Context for global state management:
 
 ```jsx
 const AuthContext = createContext();
@@ -136,14 +132,14 @@ export const AuthProvider = ({ children }) => {
 };
 ```
 
-**2. Handling API Data Mismatches**
+### 2. Handling API Data Mismatches
 
-The API (`https://dummyjson.com/posts`) didn't provide images, but the Figma design required them. I learned to creatively solve this by implementing placeholder images:
+The API (`https://dummyjson.com/posts`) didn't provide images, but the Figma design required them. I solved this by implementing consistent placeholder images:
 
 ```javascript
 const mappedCourses = data.posts.map((post, index) => ({
   id: post.id,
-  image: `https://picsum.photos/seed/${post.id}/400/240`, // Consistent image per post
+  image: `https://picsum.photos/seed/${post.id}/400/240`,
   moduleNumber: `Module ${String(index + 1).padStart(2, '0')}`,
   title: post.title,
   description: post.body.substring(0, 120) + '...',
@@ -151,9 +147,9 @@ const mappedCourses = data.posts.map((post, index) => ({
 }));
 ```
 
-**3. Component Reusability**
+### 3. Component Reusability
 
-I focused on creating truly reusable components with clear props interfaces:
+Created reusable components with clear prop interfaces:
 
 ```jsx
 const CourseCard = ({
@@ -170,47 +166,47 @@ const CourseCard = ({
 };
 ```
 
-**4. Loading and Error States**
+### 4. Loading and Error States
 
-I implemented proper UX patterns for async operations:
+Implemented proper UX patterns for async operations:
 
 ```jsx
 // Loading state with skeleton cards
-{
-  loading && [...Array(8)].map((_, i) => <CardSkeleton key={i} />);
-}
+{loading && [...Array(8)].map((_, i) => <CardSkeleton key={i} />)}
 
 // Error state with retry
-{
-  error && <ErrorMessage message={error} onRetry={fetchCourses} />;
-}
+{error && <ErrorMessage message={error} onRetry={fetchCourses} />}
 
 // Success state
-{
-  !loading &&
-    !error &&
-    courses.map((course) => <CourseCard key={course.id} {...course} />);
-}
+{!loading && !error && courses.map((course) => (
+  <CourseCard key={course.id} {...course} />
+))}
 ```
 
-**5. Responsive Design with Tailwind**
+### 5. Responsive Design with Tailwind
 
-I learned to effectively use Tailwind's responsive utilities for adaptive layouts:
+Leveraged Tailwind's responsive utilities for adaptive layouts:
 
 ```jsx
-className =
-  'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6';
+<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+  {/* Course cards */}
+</div>
 ```
 
-### Useful resources
+## 📚 Resources
 
-- [React Context API Documentation](https://react.dev/learn/passing-data-deeply-with-context) - This helped me understand how to properly structure and use Context for global state management
-- [Tailwind CSS Documentation](https://tailwindcss.com/docs) - Essential reference for custom configuration and responsive utilities
-- [Picsum Photos](https://picsum.photos/) - Great solution for generating consistent placeholder images based on seed values
-- [MDN Fetch API Guide](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) - Comprehensive guide for handling HTTP requests and error states
+- [React Context API Documentation](https://react.dev/learn/passing-data-deeply-with-context) - Essential guide for structuring Context for global state management
+- [Tailwind CSS Documentation](https://tailwindcss.com/docs) - Comprehensive reference for custom configuration and responsive utilities
+- [Picsum Photos](https://picsum.photos/) - Excellent solution for generating consistent placeholder images
+- [MDN Fetch API Guide](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) - Complete guide for handling HTTP requests and error states
 
-## Author
+## 👨‍💻 Author
 
-- Name - [Samuel Hounsou]
-- LinkedIn - [Samuel Hounsou](https://linkedin.com/in/samuelhounsou)
-- GitHub - [@sam-hsu](https://github.com/sam-hsu)
+**Samuel Hounsou**
+
+- LinkedIn: [Samuel Hounsou](https://linkedin.com/in/samuelhounsou)
+- GitHub: [@hsu-sam](https://github.com/hsu-sam)
+
+---
+
+⭐ If you found this project helpful, please consider giving it a star!
