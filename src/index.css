@@ -1,0 +1,69 @@
+@import 'tailwindcss';
+
+/* ======================
+   Fonts
+====================== */
+
+/* manrope-regular */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/manrope-v20-latin-regular.woff2') format('woff2');
+}
+
+/* manrope-500 */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/manrope-v20-latin-500.woff2') format('woff2');
+}
+
+/* manrope-700 */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/manrope-v20-latin-700.woff2') format('woff2');
+}
+
+@theme {
+  --color-spectorly-info: rgba(60, 143, 240, 1);
+  --color-spectorly-border: rgba(224, 228, 231, 1);
+  --color-spectorly-bg-main: rgba(247, 249, 250, 1);
+  --color-spectorly-primary-light: rgba(214, 245, 247, 1);
+  --color-spectorly-bg-card: rgba(255, 255, 255, 1);
+  --color-spectorly-dark-gray: rgba(30, 30, 30, 1);
+  --color-spectorly-secondary-gray: rgba(111, 111, 111, 1);
+  --color-spectorly-disabled: rgba(158, 163, 169, 1);
+  --color-spectorly-success: rgba(16, 185, 98, 1);
+
+  --color-spectorly-error: rgba(238, 74, 78, 1);
+  --color-spectorly-bg-error: rgba(255, 244, 244, 1);
+}
+
+*,
+::after,
+::before {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Manrope';
+  font-size: 16px;
+  font-weight: 500;
+  max-width: 1440px;
+  min-height: 100vh;
+  margin: 0 auto;
+  font-size: 0.875rem;
+  transition: font-family 0.3s ease;
+  background-color: var(--color-spectorly-bg-main);
+}
+
+button {
+  appearance: none;
+}
